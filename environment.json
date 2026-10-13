@@ -1,0 +1,30 @@
+{
+  "timestamp_local": "2026-08-12 22:37:36 +0900",
+  "python": "3.12.13",
+  "numpy": "2.3.5",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "logical_cpu_count": 12,
+  "blas": {
+    "name": "scipy-openblas",
+    "version": "0.3.30",
+    "configuration": "OpenBLAS 0.3.30 USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24"
+  },
+  "simd_found": [
+    "SSSE3",
+    "SSE41",
+    "POPCNT",
+    "SSE42",
+    "AVX",
+    "F16C",
+    "FMA3",
+    "AVX2",
+    "AVX512F",
+    "AVX512CD",
+    "AVX512_SKX",
+    "AVX512_CLX",
+    "AVX512_CNL",
+    "AVX512_ICL"
+  ],
+  "threadpools_error": "ModuleNotFoundError(\"No module named 'threadpoolctl'\")"
+}
