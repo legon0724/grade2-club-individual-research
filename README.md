@@ -7,12 +7,14 @@ NumPy로 FP32 행렬곱과 INT8 양자화 후 INT32 누산 행렬곱의 실행 �
 |---|---|
 | `experiment.py` | 실험 코드 (시드 20260812+N, 반복 5회 중앙값) |
 | `make_figures.py` | 그래프 생성 코드 |
+| `figures/` | `results_20260812/results.json`으로 생성한 보고서 그림 1 (`python make_figures.py --results results_20260812/results.json`) |
+| `requirements.txt` | 8/12 측정 환경의 패키지 버전 |
 | `results_20260812/` | 보고서에 사용한 원시 결과 (2026-08-12 22:42, 본인 PC) |
 | `rerun_20261013/` | 작성자 본인 재실행 결과 (2026-10-13 23:06, 같은 PC) + 실행 화면 |
 
 ## 실행
 ```
-pip install numpy
+pip install -r requirements.txt
 python experiment.py --outdir results
 ```
 
