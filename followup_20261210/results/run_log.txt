@@ -1,0 +1,51 @@
+{
+  "timestamp_local": "2026-12-10 17:04:04 +0900",
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "logical_cpu_count": 12,
+  "numpy_blas": {
+    "name": "scipy-openblas",
+    "found": true,
+    "version": "0.3.34.237.2",
+    "detection method": "pkgconfig",
+    "include directory": "C:/Users/runneradmin/AppData/Local/Temp/cibw-run-4tkbs59h/cp312-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include",
+    "lib directory": "C:/Users/runneradmin/AppData/Local/Temp/cibw-run-4tkbs59h/cp312-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib",
+    "openblas configuration": "OpenBLAS 0.3.34.237.2  USE64BITINT DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=24",
+    "pc file directory": "D:/a/numpy-release/numpy-release/.openblas"
+  },
+  "simd_found": [
+    "X86_V3"
+  ],
+  "torch": "2.15.0+cpu",
+  "torch_threads": 6,
+  "torch_cpu_capability": "AVX512",
+  "torch_mkldnn": true,
+  "onnxruntime": "1.32.0",
+  "seed": 20260812,
+  "repeats": 7,
+  "sizes": [
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ]
+}
+N=256 측정 중...
+  numpy_fp32=0.510ms, numpy_int32=20.022ms, torch_fp32=0.511ms, torch_int8=0.271ms, ort_int8=2.024ms, quant=0.108ms
+  NMAE per-tensor=1.4069%  per-channel=0.9900%
+N=512 측정 중...
+  numpy_fp32=2.322ms, numpy_int32=168.772ms, torch_fp32=0.933ms, torch_int8=0.237ms, ort_int8=17.752ms, quant=2.004ms
+  NMAE per-tensor=1.5740%  per-channel=1.0480%
+N=1024 측정 중...
+  numpy_fp32=9.616ms, torch_fp32=9.562ms, torch_int8=1.875ms, ort_int8=104.497ms, quant=8.012ms
+  NMAE per-tensor=1.6798%  per-channel=1.1101%
+N=2048 측정 중...
+  numpy_fp32=47.935ms, torch_fp32=43.072ms, torch_int8=10.137ms, ort_int8=722.012ms, quant=38.509ms
+  NMAE per-tensor=1.6799%  per-channel=1.1638%
+N=4096 측정 중...
+  numpy_fp32=233.715ms, torch_fp32=307.257ms, torch_int8=80.271ms, ort_int8=5372.121ms, quant=117.723ms
+  NMAE per-tensor=1.7440%  per-channel=1.2238%
+저장: results\results.json, results\results.csv

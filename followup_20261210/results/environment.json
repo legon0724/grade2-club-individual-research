@@ -1,0 +1,35 @@
+{
+  "timestamp_local": "2026-12-10 17:04:04 +0900",
+  "python": "3.12.14",
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "logical_cpu_count": 12,
+  "numpy_blas": {
+    "name": "scipy-openblas",
+    "found": true,
+    "version": "0.3.34.237.2",
+    "detection method": "pkgconfig",
+    "include directory": "C:/Users/runneradmin/AppData/Local/Temp/cibw-run-4tkbs59h/cp312-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include",
+    "lib directory": "C:/Users/runneradmin/AppData/Local/Temp/cibw-run-4tkbs59h/cp312-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib",
+    "openblas configuration": "OpenBLAS 0.3.34.237.2  USE64BITINT DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=24",
+    "pc file directory": "D:/a/numpy-release/numpy-release/.openblas"
+  },
+  "simd_found": [
+    "X86_V3"
+  ],
+  "torch": "2.15.0+cpu",
+  "torch_threads": 6,
+  "torch_cpu_capability": "AVX512",
+  "torch_mkldnn": true,
+  "onnxruntime": "1.32.0",
+  "seed": 20260812,
+  "repeats": 7,
+  "sizes": [
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ]
+}
