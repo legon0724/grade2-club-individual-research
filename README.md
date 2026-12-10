@@ -1,5 +1,7 @@
 # 고2 동아리 개인 탐구: INT8 양자화 행렬곱 CPU 실측
 
+**한국어** | [English](README.en.md) | [日本語](README.ja.md)
+
 NumPy로 FP32 행렬곱과 INT8 양자화 후 INT32 누산 행렬곱의 실행 시간·오차(NMAE)를 N=64~2048에서 비교한 실험.
 
 ## 파일
@@ -10,7 +12,7 @@ NumPy로 FP32 행렬곱과 INT8 양자화 후 INT32 누산 행렬곱의 실행 �
 | `figures/` | `make_figures.py`가 `results_20260812/results.json`에서 생성한 결과 요약 그래프(시간·지연배수·NMAE·표). 보고서 그림 1과 같은 수치를 쓰지만 보고서용으로 따로 편집한 그림과는 형태가 다름 |
 | `requirements.txt` | 8/12 측정 환경의 패키지 버전 |
 | `results_20260812/` | 보고서에 사용한 원시 결과 (2026-08-12 22:42, 본인 PC) |
-| `report/` | 제출한 동아리 탐구 계획서·탐구 보고서 PDF(제출본 그대로), 후속 실험 보고서 PDF |
+| `report/` | 제출한 동아리 탐구 계획서·탐구 보고서 PDF(제출본 그대로), 후속 실험 보고서 PDF. `report/en/`, `report/ja/`는 영어·일본어 번역본(원본은 한국어) |
 | `followup_20261210/` | 후속 실험: 같은 PC·같은 입력에서 최적화된 INT8 경로(PyTorch, ONNX Runtime), 양자화 시간, per-channel 오차 측정 (자세한 내용은 폴더 README) |
 | `rerun_20261013/` | 작성자 본인 재실행 결과 (2026-10-13 23:06, 같은 PC) + 실행 화면 |
 
